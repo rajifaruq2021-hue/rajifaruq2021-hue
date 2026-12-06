@@ -2,7 +2,7 @@
 
 [![Degree](https://img.shields.io/badge/Degree-BSc%20Data%20Science%20%26%20AI-0052CC?style=flat&logo=bookstack)](https://www.iu.org)
 [![University](https://img.shields.io/badge/University-IU%20International%20University-ED1C24?style=flat)](https://www.iu.org)
-[![Location](https://img.shields.io/badge/Location-Germany-2ea44f?style=flat&logo=google-maps)]()
+[![Location](https://img.shields.io/badge/Location-Nigeria-2ea44f?style=flat&logo=google-maps)]()
 [![Email](https://img.shields.io/badge/Email-rajifaruq2021%40gmail.com-D14836?style=flat&logo=gmail)](mailto:rajifaruq2021@gmail.com)
 
 I am a **Data Science & Artificial Intelligence** student at **IU International University of Applied Sciences** in Germany. My focus is on building rigorous, reproducible machine learning and deep learning pipelines, with hands-on expertise in computer vision, natural language processing, and statistical feature engineering.

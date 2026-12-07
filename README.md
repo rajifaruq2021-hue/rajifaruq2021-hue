@@ -26,6 +26,8 @@ I am a **Data Science & Artificial Intelligence** student at **IU International 
 
 | Project | Description | Core Stack |
 | :--- | :--- | :--- |
+| 📈 **[Applied Data Science & ML Portfolio](https://github.com/rajifaruq2021-hue/applied-data-science-ml-portfolio)** | 7 end-to-end applied analytics, statistical inference (`OLS`, `Logit`), regression, and clinical/credit risk classification projects. | `Scikit-Learn`, `Statsmodels`, `Pandas` |
+| 🚀 **[DataraFlow Data Engineering, SQL & DSA](https://github.com/rajifaruq2021-hue/dataraflow-cohort-2-main)** | 12-week Python, Azure SQL Server analytics (window functions, recursive CTEs, gaps-and-islands) & 100% Distinction DSA mastery. | `Python`, `T-SQL`, `DSA`, `Pandas` |
 | 🧠 **[Batch Normalization Deep Learning Study](https://github.com/rajifaruq2021-hue/dl_batch_normalization_study)** | Empirical benchmark on deep network training acceleration, gradient smoothing, and spatial normalization across MLP and CNN architectures. | `PyTorch`, `Matplotlib`, `NumPy` |
 | 👁️ **[Handwritten Digit Recognition Benchmark](https://github.com/rajifaruq2021-hue/cv_handwritten_digit_recognition)** | Historical LeCun (1989) 4-layer CNN compared against modern deep architectures on MNIST digit classification with full error analysis. | `PyTorch`, `Torchvision`, `Scikit-Learn` |
 | 📊 **[Workplace Mental Health Segmentation](https://github.com/rajifaruq2021-hue/ml_unsupervised_mental_health_clustering)** | Unsupervised learning case study utilizing PCA, t-SNE dimensionality reduction, and K-Means clustering on workplace mental health survey data. | `Scikit-Learn`, `Pandas`, `Seaborn` |

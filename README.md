@@ -6,7 +6,7 @@
 [![Location](https://img.shields.io/badge/Location-Nigeria-2ea44f?style=flat&logo=google-maps)]()
 [![Email](https://img.shields.io/badge/Email-rajifaruq2021%40gmail.com-D14836?style=flat&logo=gmail)](mailto:rajifaruq2021@gmail.com)
 
-I am a **Petroleum Engineering graduate** from the **University of Ibadan**, currently pursuing **BSc Applied Artificial Intelligence** at **IU International University of Applied Sciences (Germany)** and **BSc Computer Science** at **University of the People (UoPeople)**. My focus is on building rigorous, reproducible machine learning, deep learning, and SQL/data engineering pipelines—combining strong engineering fundamentals with hands-on expertise in computer vision, natural language processing, and statistical feature engineering.
+I am a **Petroleum Engineering graduate** from the **University of Ibadan**, currently pursuing **BSc Applied Artificial Intelligence** at **IU International University of Applied Sciences (Germany)** and **BSc Computer Science** at **University of the People (UoPeople)**. My focus is on building rigorous, reproducible machine learning, deep learning, and SQL/data engineering pipelines, combining strong engineering fundamentals with hands-on expertise in computer vision, natural language processing, and statistical feature engineering.
 
 ---
 

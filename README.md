@@ -1,4 +1,4 @@
-# I'm Raji Faruq Ishola, May The Peace Of Almighty Be Upon You, You Are Welcome.
+# Hello, I'm Raji Faruq Ishola - Welcome. May the peace of the Almighty be upon you.
 
 [![Petroleum Engineering](https://img.shields.io/badge/BSc-Petroleum%20Engineering%20(UI)-0F766E?style=flat&logo=graduation-cap)]()
 [![Applied AI](https://img.shields.io/badge/BSc-Applied%20AI%20(IU%20Germany)-0052CC?style=flat&logo=bookstack)](https://www.iu.org)

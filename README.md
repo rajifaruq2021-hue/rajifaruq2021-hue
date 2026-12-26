@@ -53,3 +53,14 @@ I am a **Petroleum Engineering graduate** from the **University of Ibadan**, cur
 ### 📬 Get In Touch
 - ✉️ **Email:** [rajifaruq2021@gmail.com](mailto:rajifaruq2021@gmail.com)
 - 💼 **GitHub:** [rajifaruq2021-hue](https://github.com/rajifaruq2021-hue)
+
+---
+
+## Featured Applied ML Capstone Projects
+Explore my end-to-end Machine Learning & Data Science Capstone Portfolio: **[applied-ml-capstone-projects](https://github.com/rajifaruq2021-hue/applied-ml-capstone-projects)**
+- **Naija Used Cars Price Prediction** (Regression)
+- **Telecom Customer Churn Prediction** (Classification)
+- **Student Maths Performance Predictor** (Classification)
+- **Oyo State Maize Yield Prediction** (Regression)
+- **Lagos Trip Duration Prediction & Tuning** (Regression + Hyperparameter Tuning)
+- **Mobile Money Fraud Detection & Tuning** (Imbalanced Classification + Tuning)
